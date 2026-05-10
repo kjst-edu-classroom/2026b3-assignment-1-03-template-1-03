@@ -1,0 +1,48 @@
+## 採点グループの定義（solution ブランチで管理）
+
+# 公開テスト（ローカルで uv run pytest で確認できる）
+[[public]]
+class = "TestWhileBreak"
+name = "while + break（ex01〜03）"
+score = 9
+
+[[public]]
+class = "TestEOFError"
+name = "try-except EOFError（ex04〜07）"
+score = 12
+
+[[public]]
+class = "TestStripFilter"
+name = "フィルター strip（ex08〜10）"
+score = 9
+
+[[public]]
+class = "TestInFilter"
+name = "フィルター in / not in（ex11〜13）"
+score = 9
+
+[[public]]
+class = "TestState"
+name = "状態を覚える（ex14〜18）"
+score = 15
+
+[[public]]
+class = "TestAccumulator"
+name = "累積 + replace（ex19〜22）"
+score = 12
+
+[[public]]
+class = "TestAverage"
+name = "平均（ex23〜25）"
+score = 9
+
+[[public]]
+class = "TestSplit"
+name = "split（ex26〜28）"
+score = 9
+
+# 非公開テスト（採点のみ、CI で取得）
+[[hidden]]
+class = "TestScriptsHidden"
+name = "スクリプト追加検証"
+score = 16
